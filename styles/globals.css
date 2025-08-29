@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply text-slate-900 bg-white; }
+
+.btn-primary { @apply bg-atlGold text-atlNavy px-6 py-3 rounded-xl font-semibold shadow transition-transform hover:scale-[1.02]; }
+.section-title { @apply text-3xl md:text-4xl font-bold text-atlNavy; }
+
+.card { @apply bg-white rounded-2xl p-6 shadow border border-slate-200 transition hover:shadow-lg; }
+.card-dark { @apply bg-atlNavy text-white border border-atlGold/20; }
+
+/* Hero typography sizes adjusted smaller for tech-vibe */
+.welcome-small { @apply text-sm md:text-base text-white/90 tracking-wide mb-2; }
+.motto-line { @apply text-xl md:text-2xl lg:text-3xl font-extrabold text-white tracking-wide; }
+
+/* Arrow */
+.arrow-down { @apply text-white text-2xl animate-bounce; }
